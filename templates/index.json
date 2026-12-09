@@ -16,7 +16,7 @@
           "type": "slide",
           "settings": {
             "image": "shopify://shop_images/image-slide-1.png",
-            "image_mobile": "shopify://shop_images/trial-one.png",
+            "image_mobile": "shopify://shop_images/trial_3.png",
             "focal_point": "center center",
             "alt_text": ""
           }
