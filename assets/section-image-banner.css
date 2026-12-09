@@ -556,10 +556,17 @@
   transform: scale(1);
 }
 
+.hero-rot .hslide picture {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
 .hero-rot .hslide__img {
   width: 100%;
   height: 100%;
   object-fit: cover;
+  object-position: var(--slide-focal, center center);
   display: block;
 }
 
@@ -804,5 +811,36 @@
   .hero-rot .hslide {
     transition: opacity 0.4s ease !important;
     transform: none !important;
+  }
+}
+
+/* Home Page Mobile Banner Sizing (375 x 450px proportion) */
+@media screen and (max-width: 749px) {
+  .template-index .hero-rot .hero-in,
+  .template-index .hero-rot .banner__content {
+    min-height: 0;
+    padding: 24px var(--gut, 18px) 48px;
+  }
+
+  .template-index .hero-rot .hero-title,
+  .template-index .hero-rot .d1 {
+    font-size: clamp(32px, 8.5vw, 44px) !important;
+    margin-bottom: 12px !important;
+  }
+
+  .template-index .hero-rot .hero-desc,
+  .template-index .hero-rot .sub {
+    font-size: 16px !important;
+    line-height: 1.45 !important;
+    margin-bottom: 20px !important;
+  }
+
+  .template-index .hero-rot .btn {
+    font-size: 1.35rem !important;
+    padding: 10px 22px !important;
+  }
+
+  .template-index .hero-rot .hdots {
+    bottom: 14px;
   }
 }

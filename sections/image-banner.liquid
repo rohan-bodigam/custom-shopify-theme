@@ -29,6 +29,19 @@
         linear-gradient(90deg, rgba(23, 23, 23, 0.75) 0%, rgba(23, 23, 23, 0.35) 100%);
     }
   }
+
+  {%- if request.page_type == 'index' -%}
+    @media screen and (max-width: 749px) {
+      #Banner-{{ section.id }}.hero-rot {
+        min-height: {{ section.settings.mobile_banner_height | default: 450 }}px;
+        height: {{ section.settings.mobile_banner_height | default: 450 }}px;
+      }
+
+      #Banner-{{ section.id }}.hero-rot .banner__content {
+        min-height: 0;
+      }
+    }
+  {%- endif -%}
 {%- endstyle -%}
 
 {%- liquid
@@ -74,15 +87,23 @@
           class="hslide{% if forloop.first %} on{% endif %}"
           data-slide-index="{{ forloop.index0 }}"
           data-block-id="{{ block.id }}"
-          style="background-position: {{ block.settings.focal_point }};"
+          style="background-position: {{ block.settings.focal_point }}; --slide-focal: {{ block.settings.focal_point | default: 'center center' }};"
           role="img"
           aria-label="{{ block.settings.alt_text | default: block.settings.image.alt | default: section.settings.heading | escape }}"
           {% unless forloop.first %}aria-hidden="true"{% endunless %}
           {{ block.shopify_attributes }}
         >
-          {%- if block.settings.image_mobile != blank -%}
+          {%- if block.settings.image_mobile != blank and block.settings.image != blank -%}
             <picture>
-              <source media="(max-width: 749px)" srcset="{{ block.settings.image_mobile | image_url: width: 1100 }}">
+              <source
+                media="(max-width: 749px)"
+                srcset="
+                  {{ block.settings.image_mobile | image_url: width: 375 }} 375w,
+                  {{ block.settings.image_mobile | image_url: width: 750 }} 750w,
+                  {{ block.settings.image_mobile | image_url: width: 1100 }} 1100w
+                "
+                sizes="100vw"
+              >
               {{
                 block.settings.image
                 | image_url: width: 3840
@@ -102,6 +123,17 @@
                 loading: slide_loading,
                 fetchpriority: slide_fetchpriority,
                 widths: '375, 550, 750, 1100, 1500, 1780, 2000, 3000, 3840',
+                sizes: '100vw',
+                class: 'hslide__img'
+            }}
+          {%- elsif block.settings.image_mobile != blank -%}
+            {{
+              block.settings.image_mobile
+              | image_url: width: 1100
+              | image_tag:
+                loading: slide_loading,
+                fetchpriority: slide_fetchpriority,
+                widths: '375, 550, 750, 1100',
                 sizes: '100vw',
                 class: 'hslide__img'
             }}
@@ -604,6 +636,17 @@
       ],
       "default": "large",
       "label": "Banner height"
+    },
+    {
+      "type": "range",
+      "id": "mobile_banner_height",
+      "min": 300,
+      "max": 700,
+      "step": 10,
+      "unit": "px",
+      "label": "Mobile banner height (Home page)",
+      "default": 450,
+      "info": "Applies only on the home page in mobile view (up to 749px width)."
     },
     {
       "type": "select",
