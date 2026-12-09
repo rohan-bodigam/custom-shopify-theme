@@ -16,7 +16,7 @@
           "type": "slide",
           "settings": {
             "image": "shopify://shop_images/image-slide-1.png",
-            "image_mobile": "shopify://shop_images/Homepage-01_375x450_49ffc78c-1761-432d-abfc-b41586a003d6.png",
+            "image_mobile": "shopify://shop_images/trial-one.png",
             "focal_point": "center center",
             "alt_text": ""
           }
@@ -52,7 +52,7 @@
           "type": "slide",
           "settings": {
             "image": "shopify://shop_images/image-slide-5.png",
-            "image_mobile": "shopify://shop_images/Homepage-05_375x450_d894b911-a7ff-48e8-b672-40977bc92b8b.png",
+            "image_mobile": "shopify://shop_images/Homepage-01_Full_375x450_4f8e078a-50b7-4d67-91df-14b6f3f1e2a4.png",
             "focal_point": "center center",
             "alt_text": "Stories of India - Celebration and Family Gathering"
           }
