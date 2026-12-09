@@ -16,7 +16,7 @@
           "type": "slide",
           "settings": {
             "image": "shopify://shop_images/image-slide-1.png",
-            "image_mobile": "shopify://shop_images/Homepage-01_Full_375x450_77c5c4b6-0424-4bf2-8d6e-60a110296b4c.png",
+            "image_mobile": "shopify://shop_images/Homepage-01_375x450_49ffc78c-1761-432d-abfc-b41586a003d6.png",
             "focal_point": "center center",
             "alt_text": ""
           }
@@ -25,6 +25,7 @@
           "type": "slide",
           "settings": {
             "image": "shopify://shop_images/image-slide-2.png",
+            "image_mobile": "shopify://shop_images/Homepage-02_375x450_3a386782-62fc-4e1a-b986-7cff69c30b5c.png",
             "focal_point": "center center",
             "alt_text": "Handcrafted Indian Textiles and Heritage Craft"
           }
@@ -33,6 +34,7 @@
           "type": "slide",
           "settings": {
             "image": "shopify://shop_images/image-slider-1.png",
+            "image_mobile": "shopify://shop_images/Homepage-03_375x450_0197002e-2db9-4bc7-a425-6386044bb60f.png",
             "focal_point": "center center",
             "alt_text": "Contemporary Handloom Clothing"
           }
@@ -41,6 +43,7 @@
           "type": "slide",
           "settings": {
             "image": "shopify://shop_images/image-slide-4.png",
+            "image_mobile": "shopify://shop_images/Homepage-05_375x450_97b0fe0a-591d-4664-b61a-8b4b152516c8.png",
             "focal_point": "center center",
             "alt_text": ""
           }
@@ -49,6 +52,7 @@
           "type": "slide",
           "settings": {
             "image": "shopify://shop_images/image-slide-5.png",
+            "image_mobile": "shopify://shop_images/Homepage-05_375x450_d894b911-a7ff-48e8-b672-40977bc92b8b.png",
             "focal_point": "center center",
             "alt_text": "Stories of India - Celebration and Family Gathering"
           }
