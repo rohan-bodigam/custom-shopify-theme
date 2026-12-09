@@ -16,6 +16,7 @@
           "type": "slide",
           "settings": {
             "image": "shopify://shop_images/image-slide-1.png",
+            "image_mobile": "shopify://shop_images/Homepage-01_Full_375x450_77c5c4b6-0424-4bf2-8d6e-60a110296b4c.png",
             "focal_point": "center center",
             "alt_text": ""
           }
@@ -78,6 +79,7 @@
         "autoplay_speed": 6,
         "enable_zoom": true,
         "image_height": "large",
+        "mobile_banner_height": 450,
         "desktop_content_position": "middle-left"
       }
     },
