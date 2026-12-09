@@ -13,6 +13,7 @@
       "type": "culture-banner",
       "settings": {
         "image": "shopify://shop_images/All_Chapters.jpg",
+        "mobile_image": "shopify://shop_images/All_Chapters_375x450_4992063d-f1fb-4476-ab9a-058b8db94fd3.png",
         "heading": "CULTURE",
         "heading_size": "display",
         "description": "Five regions, each with its own landscape, makers and ways of working with thread. Choose a chapter to read it in depth.",
@@ -21,6 +22,11 @@
         "show_thread_accent": false,
         "banner_min_height": 600,
         "banner_min_height_mobile": 400,
+        "image_horizontal_alignment": "right",
+        "image_vertical_position": 15,
+        "image_mobile_horizontal_alignment": "center",
+        "image_mobile_vertical_position": 20,
+        "use_shopify_focal_point": false,
         "overlay_opacity": 75,
         "overlay_color": "#381119",
         "text_color": "#f7f3ee"

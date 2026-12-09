@@ -14,6 +14,7 @@
       "name": "Culture Banner",
       "settings": {
         "image": "shopify://shop_images/Contemporary.jpg",
+        "mobile_image": "shopify://shop_images/Contemporary_375x450_7f4f65d1-789f-4b89-b11b-ae236413bf80.png",
         "heading": "Contemporary",
         "heading_size": "display",
         "description": "Handloom, reimagined for a new generation. Ikkat, chiffon, mul cotton and Banaras sit side by side here, cut for offices, weekends and evenings out. Each piece names its weave.",
@@ -22,6 +23,11 @@
         "show_thread_accent": false,
         "banner_min_height": 520,
         "banner_min_height_mobile": 400,
+        "image_horizontal_alignment": "right",
+        "image_vertical_position": 15,
+        "image_mobile_horizontal_alignment": "center",
+        "image_mobile_vertical_position": 20,
+        "use_shopify_focal_point": false,
         "overlay_opacity": 75,
         "overlay_color": "#381119",
         "text_color": "#f7f3ee"

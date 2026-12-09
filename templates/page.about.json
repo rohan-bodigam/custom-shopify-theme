@@ -20,10 +20,16 @@
         "tagline": "One House. Many Traditions. Endless Stories.",
         "description": "Kala Katha means \"the story of an art\", and we bring the textiles of India's regions under one house and turn them into clothes for how people live now.",
         "image": "shopify://shop_images/About_Us_Page.png",
+        "mobile_image": "shopify://shop_images/About_Us_Page_375x450_567a8513-145d-4162-af54-84a48d0080fe.png",
         "overlay_opacity": 90,
         "background_color": "#ffffff",
         "min_height_desktop": 520,
         "min_height_mobile": 400,
+        "image_horizontal_alignment": "right",
+        "image_vertical_position": 20,
+        "image_mobile_horizontal_alignment": "center",
+        "image_mobile_vertical_position": 20,
+        "use_shopify_focal_point": false,
         "padding_top": 0,
         "padding_bottom": 0
       }
@@ -194,13 +200,13 @@
       "settings": {
         "kicker": "More than a purchase",
         "heading": "WHAT YOUR CHOICE MADE POSSIBLE",
-        "background_color": "#FAF6F0",
-        "kicker_color": "#6B2230",
+        "background_color": "#faf6f0",
+        "kicker_color": "#6b2230",
         "heading_color": "#171717",
-        "number_color": "#B08D57",
-        "accent_crimson": "#6B2230",
-        "line_color": "#D6C6B8",
-        "text_color": "#4A4240",
+        "number_color": "#b08d57",
+        "accent_crimson": "#6b2230",
+        "line_color": "#d6c6b8",
+        "text_color": "#4a4240",
         "padding_top": 72,
         "padding_bottom": 80
       }

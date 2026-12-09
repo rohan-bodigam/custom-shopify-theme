@@ -22,6 +22,7 @@
       "name": "Culture Banner",
       "settings": {
         "image": "shopify://shop_images/heritage-new.png",
+        "mobile_image": "shopify://shop_images/Heritage_375x450_6f2d51ac-1cc0-4cfb-bd46-3bfa78937cd0.png",
         "heading": "Heritage",
         "heading_size": "display",
         "description": "Sarees and sets from the five regional chapters, each named for its weave and the region that made it.",
@@ -37,7 +38,7 @@
         "use_shopify_focal_point": false,
         "overlay_opacity": 75,
         "overlay_color": "#381119",
-        "text_color": "#FFFFFF"
+        "text_color": "#ffffff"
       }
     },
     "collection_list": {
