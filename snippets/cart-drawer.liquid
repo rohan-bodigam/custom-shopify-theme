@@ -531,6 +531,9 @@
             <p class="totals__total-value">{{ cart.total_price | money_with_currency }}</p>
           </div>
 
+          {%- if localization.country.iso_code == 'IN' -%}
+            <small class="tax-note caption-large rte">Shipping: Free</small>
+          {%- else -%}
           <small class="tax-note caption-large rte">
             {%- if cart.duties_included and cart.taxes_included -%}
               {%- if shop.shipping_policy.body == blank -%}
@@ -570,6 +573,8 @@
               {%- endif -%}
             {%- endif -%}
           </small>
+
+          {%- endif -%}
         </div>
 
         <!-- CTAs -->
