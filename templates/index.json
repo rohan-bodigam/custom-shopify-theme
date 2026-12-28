@@ -862,7 +862,7 @@
           "type": "faq_item",
           "settings": {
             "question": "How long does delivery take?",
-            "answer": "Standard orders within India arrive in 8–10 business days from order and payment confirmation, including processing and transit. Shipping charges are shown at checkout.",
+            "answer": "Standard shipping is free across India with no minimum order value. Standard orders arrive in 8–10 business days from order and payment confirmation, including processing and transit.",
             "answer_richtext": "",
             "open_by_default": false
           }
