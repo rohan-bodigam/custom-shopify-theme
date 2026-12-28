@@ -186,30 +186,22 @@
                   </div>
 
                   <!-- Shipping Row -->
-                  {%- assign free_shipping_threshold = 750000 -%}
-                  {%- assign shipping_fee = 25000 -%}
-                  {%- if cart.total_price >= free_shipping_threshold -%}
-                    {%- assign shipping_fee = 0 -%}
-                  {%- endif -%}
                   <div class="bag-summary-row">
                     <span>Shipping</span>
-                    <span>{% if shipping_fee == 0 %}Free{% else %}{{ shipping_fee | money }}{% endif %}</span>
+                    <span>{% if localization.country.iso_code == 'IN' %}Free{% else %}Calculated at checkout{% endif %}</span>
                   </div>
 
                   <!-- Total Row -->
-                  {%- assign bag_total = cart.total_price | plus: shipping_fee -%}
                   <div class="bag-summary-row bag-summary-row--total">
                     <span>Total</span>
-                    <span>{{ bag_total | money }}</span>
+                    <span>{{ cart.total_price | money }}</span>
                   </div>
 
-                  <p class="bag-summary-tax-note">Taxes included. Shipping is confirmed at checkout.</p>
-
-                  {%- if cart.total_price < free_shipping_threshold -%}
-                    {%- assign diff = free_shipping_threshold | minus: cart.total_price -%}
-                    <p class="bag-summary-shipping-threshold">Add {{ diff | money }} more for free shipping.</p>
+                  {%- if localization.country.iso_code == 'IN' -%}
+                    <p class="bag-summary-tax-note">Taxes included. Free shipping across India.</p>
+                    <p class="bag-summary-shipping-threshold bag-summary-shipping-threshold--unlocked">Delivery within 8–10 business days.</p>
                   {%- else -%}
-                    <p class="bag-summary-shipping-threshold bag-summary-shipping-threshold--unlocked">You have qualified for free shipping.</p>
+                    <p class="bag-summary-tax-note">Taxes included. Shipping is confirmed at checkout.</p>
                   {%- endif -%}
 
                   <!-- Checkout Button -->
