@@ -197,13 +197,7 @@
                     <span>{{ cart.total_price | money }}</span>
                   </div>
 
-                  {%- if localization.country.iso_code == 'IN' -%}
-                    <p class="bag-summary-tax-note">Taxes included. Free shipping across India.</p>
-                    <p class="bag-summary-shipping-threshold bag-summary-shipping-threshold--unlocked">Delivery within 8–10 business days.</p>
-                  {%- else -%}
-                    <p class="bag-summary-tax-note">Taxes included. Shipping is confirmed at checkout.</p>
-                  {%- endif -%}
-
+                  
                   <!-- Checkout Button -->
                   <button
                     type="submit"
